@@ -1,0 +1,11 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  title: DevOps Docs Example
+  name: devops-docs-example
+  description: Template for generating and pushing documentation for devops-docs
+
+spec:
+  type: website
+  owner: devops-platforms
+  lifecycle: production
